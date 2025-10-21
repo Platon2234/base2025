@@ -1,0 +1,15 @@
+def convert_to_fahrenheit(celsius: float) -> float:
+    """Convert Celsius to Fahrenheit."""
+    return round((celsius * 9/5) + 32, 2)
+
+
+def convert_to_celsius(fahrenheit: float) -> float:
+    """Convert Fahrenheit to Celsius."""
+    return round((fahrenheit - 32) * 5/9, 2)
+
+
+if __name__ == "__main__":
+    temps = [0, 10, 25, 37, 100]
+    converted = [convert_to_fahrenheit(t) for t in temps]
+    for c, f in zip(temps, converted):
+        print(f"{c}°C → {f}°F")
